@@ -1,0 +1,21 @@
+/* Molecule: ResultCard — valores solo desde tokens */
+.result-card {
+  background: var(--color-papel);
+  border: 1px solid var(--color-linea);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+  padding: var(--space-6);
+}
+.result-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-tinta);
+  margin: var(--space-4) 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+.result-card__text {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta-suave);
+  margin: 0;
+}

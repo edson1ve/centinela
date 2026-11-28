@@ -1,0 +1,41 @@
+/* Organism: PricingSection — valores solo desde tokens */
+.pricing { max-width: 72rem; margin: 0 auto; padding: var(--space-12) var(--space-4); }
+.pricing__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-oraculo);
+  margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+.pricing__lead {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta-suave);
+  margin: 0 0 var(--space-8);
+  max-width: 52rem;
+}
+.pricing__table-wrap { overflow-x: auto; }
+.pricing__table { width: 100%; border-collapse: collapse; }
+.pricing__table th {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-papel);
+  background: var(--color-oraculo);
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+}
+.pricing__subtitle {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-oraculo);
+  margin: var(--space-8) 0 var(--space-3);
+}
+.pricing__conditions { margin: 0; padding-left: var(--space-6); }
+.pricing__condition {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta);
+  margin-bottom: var(--space-2);
+  max-width: 52rem;
+}

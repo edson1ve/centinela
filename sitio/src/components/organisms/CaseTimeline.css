@@ -1,0 +1,36 @@
+/* Organism: CaseTimeline — valores solo desde tokens */
+.case-timeline { max-width: 72rem; margin: 0 auto; padding: var(--space-12) var(--space-4); }
+.case-timeline__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-oraculo);
+  margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+.case-timeline__intro {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta-suave);
+  margin: 0 0 var(--space-6);
+  max-width: 52rem;
+}
+.case-timeline__status {
+  background: var(--color-papel);
+  border: 1px solid var(--color-oro);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+.case-timeline__status-title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-tinta);
+  margin: 0 0 var(--space-2);
+}
+.case-timeline__status-text {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta);
+  margin: 0;
+  max-width: 52rem;
+}

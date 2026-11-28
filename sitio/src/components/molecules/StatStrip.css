@@ -1,0 +1,7 @@
+/* Molecule: StatStrip — valores solo desde tokens */
+.stat-strip {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+  margin-top: var(--space-6);
+}

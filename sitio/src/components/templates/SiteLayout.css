@@ -1,0 +1,8 @@
+/* Template: SiteLayout — valores solo desde tokens */
+body {
+  margin: 0;
+  background: var(--color-papel);
+  color: var(--color-tinta);
+  font-family: var(--font-body);
+}
+.layout-main { display: block; }

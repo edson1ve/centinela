@@ -1,0 +1,7 @@
+/* Molecule: CreditsBlock — valores solo desde tokens */
+.credits-block { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.credits-block__author {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-papel);
+}

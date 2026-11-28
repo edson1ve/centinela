@@ -1,0 +1,14 @@
+/* Molecule: TimelineItem — valores solo desde tokens */
+.timeline-item {
+  border-left: 2px solid var(--color-oro);
+  padding: var(--space-2) 0 var(--space-2) var(--space-6);
+  margin-bottom: var(--space-6);
+}
+.timeline-item__badges { display: flex; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-2); }
+.timeline-item__text {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta);
+  margin: 0;
+  max-width: 52rem;
+}

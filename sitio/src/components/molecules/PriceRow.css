@@ -1,0 +1,13 @@
+/* Molecule: PriceRow — valores solo desde tokens */
+.price-row td {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-linea);
+  vertical-align: top;
+}
+.price-row__concept { font-weight: 700; }
+.price-row__includes { color: var(--color-tinta-suave); }
+.price-row__cost { font-weight: 700; color: var(--color-oraculo); white-space: nowrap; }
+.price-row--total td { background: var(--color-papel); border-top: 2px solid var(--color-oro); }

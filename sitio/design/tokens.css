@@ -1,0 +1,32 @@
+/* Nivel 0 — Tokens. Punto de partida: Casa de Moneda (criptoinversiones.net).
+   Cambiar por proyecto. Ningun componente usa valores fuera de este archivo. */
+:root {
+  /* Color */
+  --color-oraculo: #0C3527;
+  --color-oro: #C9A227;
+  --color-papel: #FBFAF6;
+  --color-tinta: #17211C;
+  --color-tinta-suave: #4A5A51;
+  --color-linea: #D8D2C0;
+  --color-exito: #1E7A46;
+  --color-aviso: #B7791F;
+  --color-error: #B3261E;
+
+  /* Tipografia */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem;
+  --text-lg: 1.25rem; --text-xl: 1.75rem; --text-2xl: 2.5rem;
+
+  /* Espaciado (escala 4px) */
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem;
+
+  /* Forma y motion */
+  --radius-sm: 4px; --radius-md: 8px;
+  --shadow-1: 0 1px 3px rgba(23, 33, 28, 0.12);
+  --motion-fast: 120ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-fast: 0ms; }
+}

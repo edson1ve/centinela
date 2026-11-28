@@ -1,0 +1,28 @@
+/* Molecule: RoleCard — valores solo desde tokens */
+.role-card {
+  background: var(--color-papel);
+  border: 1px solid var(--color-linea);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+  padding: var(--space-6);
+}
+.role-card__name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-tinta);
+  margin: var(--space-3) 0 var(--space-1);
+  overflow-wrap: anywhere;
+}
+.role-card__provider {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-oro);
+  margin: 0 0 var(--space-3);
+}
+.role-card__text {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta-suave);
+  margin: 0;
+}

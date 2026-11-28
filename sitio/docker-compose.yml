@@ -1,0 +1,12 @@
+# Sitio CENTINELA - Ingenieria de agentes
+# Unica via de ejecucion vigente: este contenedor (regla de Edson,
+# 2026-11-28: toda version nueva corre solo en Docker).
+# Uso: docker compose up -d --build  ->  http://localhost:8124/
+services:
+  web:
+    build: .
+    image: sitio-centinela-web:latest
+    container_name: sitio-centinela-web
+    ports:
+      - "8124:80"
+    restart: unless-stopped

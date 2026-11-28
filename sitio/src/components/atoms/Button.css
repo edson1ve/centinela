@@ -1,0 +1,19 @@
+/* Atom: Button — valores solo desde tokens */
+.btn {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-oraculo);
+  cursor: pointer;
+  transition: opacity var(--motion-fast);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.btn:hover { opacity: 0.88; }
+.btn--primary { background: var(--color-oraculo); color: var(--color-papel); }
+.btn--ghost { background: transparent; color: var(--color-oraculo); }
+.btn--sm { font-size: var(--text-sm); padding: var(--space-1) var(--space-3); }
+.btn--md { font-size: var(--text-base); padding: var(--space-2) var(--space-4); }
+.btn--lg { font-size: var(--text-lg); padding: var(--space-3) var(--space-6); }

@@ -1,0 +1,9 @@
+/* Molecule: ContactCta — valores solo desde tokens */
+.contact-cta { margin-top: var(--space-8); }
+.contact-cta__text {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  color: var(--color-tinta);
+  margin: 0 0 var(--space-4);
+  max-width: 46rem;
+}

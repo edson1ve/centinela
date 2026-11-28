@@ -1,0 +1,21 @@
+/* Organism: ResultsGrid — valores solo desde tokens */
+.results-grid { max-width: 72rem; margin: 0 auto; padding: var(--space-12) var(--space-4); }
+.results-grid__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-oraculo);
+  margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+.results-grid__lead {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-tinta-suave);
+  margin: 0 0 var(--space-8);
+  max-width: 52rem;
+}
+.results-grid__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--space-6);
+}
