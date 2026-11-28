@@ -77,6 +77,10 @@ tenemos aún la máquina, pero sí el método, y el método es el producto.
   se sellan con el chip de seguridad del equipo; y se añade una puerta de
   «cliente apto»: el sistema solo se instala donde puede sostenerse.
 
+## Documentación
+
+La documentación de arquitectura completa del proyecto está en [](docs/README.md): las especificaciones v1, v2 y v3, la evaluación íntegra de Gemini y la historia del proyecto entrada a entrada (propuesta, opiniones del panel, síntesis y decisiones). Se publican el método y las decisiones íntegros; se omiten deliberadamente identificadores de infraestructura, credenciales, rutas internas y datos operativos.
+
 ## Resultados reales
 
 Todo lo de esta sección existe y es verificable: es trabajo ya ejecutado con el
